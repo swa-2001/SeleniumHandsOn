@@ -1,0 +1,15 @@
+[
+	
+	{
+		"username" : "standard_user",
+		"password"  : "secret_sauce",
+		"item" : "Sauce Labs Onesie"
+	}
+	
+	{
+			"username" : "performance_glitch_user",
+			"password"  : "secret_sauce",
+			"item" : "Sauce Labs Bike Light"
+		}
+	
+]

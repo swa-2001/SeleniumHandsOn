@@ -31,8 +31,11 @@ public class CheckOutPage {
 		first_name.sendKeys(first);
 		last_name.sendKeys(last);
 		postal_code.sendKeys(postal);
-		continue_button.click();
 		
+	}
+	public CheckoutOverview click_continue() {
+		continue_button.click();
+		return new CheckoutOverview(driver);
 	}
 	
 

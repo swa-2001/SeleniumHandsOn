@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-08T12:09:15 IST" name="Default suite" finished-at="2025-12-08T12:09:20 IST" duration-ms="5414">
+    <groups>
+    </groups>
+    <test started-at="2025-12-08T12:09:15 IST" name="Default test" finished-at="2025-12-08T12:09:20 IST" duration-ms="5414">
+      <class name="Project.tests.SubmitOrderTest">
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:Project.tests.SubmitOrderTest@7eac9008]" started-at="2025-12-08T12:09:15 IST" name="launchApp" finished-at="2025-12-08T12:09:18 IST" duration-ms="3664" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method signature="submitorder()[pri:0, instance:Project.tests.SubmitOrderTest@7eac9008]" started-at="2025-12-08T12:09:18 IST" name="submitorder" finished-at="2025-12-08T12:09:20 IST" duration-ms="1275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitorder -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Project.tests.SubmitOrderTest@7eac9008]" started-at="2025-12-08T12:09:20 IST" name="teardown" finished-at="2025-12-08T12:09:20 IST" duration-ms="430" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- Project.tests.SubmitOrderTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

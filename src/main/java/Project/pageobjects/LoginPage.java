@@ -24,6 +24,13 @@ public class LoginPage {
 	@FindBy(id="login-button")
 	WebElement login;
 	
+	@FindBy(css="h3[data-test='error']")
+	WebElement error;
+	
+	@FindBy(className="app_logo")
+	WebElement appName;
+	
+	
 	public ProductCatalogue login_app(String user,String pass) {
 		username.sendKeys(user);
 		password.sendKeys(pass);
@@ -31,9 +38,15 @@ public class LoginPage {
 		ProductCatalogue p = new ProductCatalogue(driver);
 		return p;
 	}
+	public String getErrorMessage() {
+		return error.getText();
+	}
 	
 	public void firstpage() {
 		driver.get("https://www.saucedemo.com/");
+	}
+	public WebElement getAppName() {
+		return appName;
 	}
 
 }
